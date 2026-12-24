@@ -34,7 +34,7 @@ You will be able to dowload an .AAB file for yourself a bit later.
 
 ## Author
 
-* **Andriy Bobchuk** - [andriybobchuk.com](https://andriybobchuk.com)
+* **Andriy Bobchuk** - [GitHub](https://github.com/andriybobchuk)
 
 ## License
 
